@@ -1,0 +1,10 @@
+    <h2>Post részletek</h2>
+
+    <div *ngIf="post() as post">
+      <p><b>ID:</b> {{ post.id }}</p>
+      <p><b>User ID:</b> {{ post.userId }}</p>
+      <p><b>Cím:</b> {{ post.title }}</p>
+      <p><b>Tartalom:</b> {{ post.body }}</p>
+    </div>
+
+    <button (click)="back()">Vissza</button>
